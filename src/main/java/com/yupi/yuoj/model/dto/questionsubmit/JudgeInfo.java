@@ -1,11 +1,14 @@
 package com.yupi.yuoj.model.dto.questionsubmit;
 
 
+import lombok.Data;
+
 import java.io.Serializable;
 
 /**
  * 判题信息
  */
+@Data
 public class JudgeInfo implements Serializable {
 
     /**
